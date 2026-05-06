@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Phone</title>
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="container navbar">
+          <a href="./index.html" class="logo" aria-label="Smart Phone Hub">
+            <div class="logo-icon">
+              <div class="camera-dots"></div>
+            </div>
+            <div class="logo-text">
+              <img src="./img/Logo.png" alt="" />
+            </div>
+          </a>
+          <div class="rigth">
+            <button id="dark-btn" class="nav-btn">
+              <i class="fa-regular fa-moon"></i>Dark Mode
+            </button>
+            <button id="light-btn" class="nav-btn">
+              <i class="fa-regular fa-sun"></i> Light Mode
+            </button>
+            <div class="cart-icon cart-wrapper">
+              🛒 <span class="cart-count">0</span>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <section class="hero">
+        <div class="container herowrap">
+          <h1>Phone sale</h1>
+          <div class="controls">
+            <div class="search-container">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input
+                type="text"
+                placeholder="Search for phone..."
+                id="search-input"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+    <main>
+      <section class="sect1">
+        <div class="container phones">
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Electronics">
+              Electronics
+            </button>
+            <button class="filter-btn" data-category="Laptops">Laptops</button>
+            <button class="filter-btn" data-category="Clothing">
+              Clothing
+            </button>
+            <button class="filter-btn" data-category="Accessories">
+              Accessories
+            </button>
+          </div>
+          <div class="container phone-list"></div>
+        </div>
+      </section>
+    </main>
+    <footer></footer>
+    <script type="module" src="./js/app.js"></script>
+    <script src="./js/mode.js"></script>
+  </body>
+</html>
